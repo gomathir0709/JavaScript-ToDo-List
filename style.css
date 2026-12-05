@@ -67,3 +67,49 @@ button:hover {
     margin-top: 20px;
     list-style: none;
 }
+
+/* Task list layout */
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #f3f4f6;
+    border-radius: 8px;
+    flex-wrap: wrap;
+}
+
+/* Task name */
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Completed task */
+#taskList li:has(.complete-btn:checked) span {
+    text-decoration: line-through;
+    color: #777;
+}
+
+/* Task buttons */
+#taskList button {
+    margin: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+

@@ -113,22 +113,43 @@ button:hover {
     }
 }
 
-/* Fix checkbox alignment */
+/* Improved task row alignment */
+#taskList li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #f3f4f6;
+    border-radius: 8px;
+}
+
 #taskList .complete-btn {
-    width: auto;
+    width: 18px;
     margin: 0;
-    flex: 0 0 auto;
 }
 
-/* Align task name */
 #taskList li span {
-    flex: 1;
-    min-width: 120px;
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
-/* Keep buttons together */
 #taskList li button {
-    flex: 0 0 auto;
+    margin: 0;
+    white-space: nowrap;
 }
+
+@media (max-width: 480px) {
+    #taskList li {
+        gap: 6px;
+        padding: 10px;
+    }
+
+    #taskList li button {
+        padding: 9px;
+    }
+}
+
 
 

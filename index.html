@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple JavaScript To-Do List application">
+    <title>My To-Do List</title>
+</head>
+<body>
+
+    <header>
+        <h1>My To-Do List</h1>
+        <p>Organize your daily tasks</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Add a New Task</h2>
+
+            <input type="text" id="taskInput" placeholder="Enter your task">
+
+            <button id="addTaskBtn">Add Task</button>
+        </section>
+
+        <section>
+            <h2>My Tasks</h2>
+
+            <button data-filter="all">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="completed">Completed</button>
+
+            <ul id="taskList"></ul>
+        </section>
+    </main>
+
+</body>
+</html>

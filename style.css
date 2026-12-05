@@ -113,3 +113,22 @@ button:hover {
     }
 }
 
+/* Fix checkbox alignment */
+#taskList .complete-btn {
+    width: auto;
+    margin: 0;
+    flex: 0 0 auto;
+}
+
+/* Align task name */
+#taskList li span {
+    flex: 1;
+    min-width: 120px;
+}
+
+/* Keep buttons together */
+#taskList li button {
+    flex: 0 0 auto;
+}
+
+
